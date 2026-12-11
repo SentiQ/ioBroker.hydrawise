@@ -953,10 +953,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsconfig/node22@npm:^22.0.6":
-  version: 22.0.6
-  resolution: "@tsconfig/node22@npm:22.0.6"
-  checksum: 10c0/595f70f90820a16b34db5e192ac47f66567b694c14a2249e24009df27214fab665f6634c6346ad1b6aa2d222aee7377edfeba7821f0076cba075bc79a0be728c
+"@tsconfig/node22@npm:^22.0.7":
+  version: 22.0.7
+  resolution: "@tsconfig/node22@npm:22.0.7"
+  checksum: 10c0/344b7e8918ea6e47381e4861c3adaea1fcb9542fefd084034b5b95006cc95c8a326a31678496425978607274f855fff9e0489466dec7140cf1928e354702fc1f
   languageName: node
   linkType: hard
 
@@ -2563,7 +2563,7 @@ __metadata:
     "@iobroker/adapter-dev": "npm:^1.5.0"
     "@iobroker/eslint-config": "npm:^2.2.0"
     "@iobroker/testing": "npm:^6.3.4"
-    "@tsconfig/node22": "npm:^22.0.6"
+    "@tsconfig/node22": "npm:^22.0.7"
     "@types/node": "npm:^22.20.7"
     "@types/proxyquire": "npm:^1.3.31"
     "@typescript/native": "npm:typescript@~7.0.2"
