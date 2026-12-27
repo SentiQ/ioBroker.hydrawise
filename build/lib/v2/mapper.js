@@ -83,6 +83,7 @@ function v2StructureKey(controller) {
 function mapControllerStates(controller) {
   var _a, _b, _c, _d, _e, _f, _g, _h, _i, _j, _k;
   const lastContact = tsValue(controller == null ? void 0 : controller.lastContactTime) || tsValue((_a = controller == null ? void 0 : controller.status) == null ? void 0 : _a.lastContact);
+  const online = Boolean((_c = controller == null ? void 0 : controller.online) != null ? _c : (_b = controller == null ? void 0 : controller.status) == null ? void 0 : _b.online);
   return [
     {
       id: "controller.id",
@@ -94,13 +95,25 @@ function mapControllerStates(controller) {
       id: "controller.name",
       type: "state",
       common: { name: "controller name", type: "string", role: "text", read: true, write: false },
-      value: (_b = controller == null ? void 0 : controller.name) != null ? _b : ""
+      value: (_d = controller == null ? void 0 : controller.name) != null ? _d : ""
     },
     {
       id: "controller.online",
       type: "state",
       common: { name: "online", type: "boolean", role: "indicator.reachable", read: true, write: false },
-      value: Boolean((_d = controller == null ? void 0 : controller.online) != null ? _d : (_c = controller == null ? void 0 : controller.status) == null ? void 0 : _c.online)
+      value: online
+    },
+    {
+      id: "controller.unreachable",
+      type: "state",
+      common: {
+        name: "unreachable",
+        type: "boolean",
+        role: "indicator.maintenance.unreach",
+        read: true,
+        write: false
+      },
+      value: !online
     },
     {
       id: "controller.serial",

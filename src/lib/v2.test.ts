@@ -121,6 +121,9 @@ describe('v2 => mapper', () => {
         const c = mapControllerStates(controller);
         expect(c.find(n => n.id === 'controller.name')?.value).to.equal('Garden');
         expect(c.find(n => n.id === 'controller.online')?.value).to.equal(true);
+        expect(c.find(n => n.id === 'controller.online')?.common.role).to.equal('indicator.reachable');
+        expect(c.find(n => n.id === 'controller.unreachable')?.value).to.equal(false);
+        expect(c.find(n => n.id === 'controller.unreachable')?.common.role).to.equal('indicator.maintenance.unreach');
 
         const z = mapZoneStates(controller.zones[0]);
         expect(z.find(n => n.id === 'zones.1.running')?.value).to.equal(true);
@@ -129,6 +132,12 @@ describe('v2 => mapper', () => {
         const s = mapSensorStates(controller.sensors[0]);
         expect(s.find(n => n.id === 'sensors.3.waterFlow')?.value).to.equal(12.5);
         expect(s.find(n => n.id === 'sensors.3.type')?.value).to.equal('FLOW');
+    });
+
+    it('should invert controller.unreachable from controller.online', () => {
+        const offline = mapControllerStates({ ...controller, online: false });
+        expect(offline.find(n => n.id === 'controller.online')?.value).to.equal(false);
+        expect(offline.find(n => n.id === 'controller.unreachable')?.value).to.equal(true);
     });
 
     it('should change structure key when zones change', () => {

@@ -108,6 +108,7 @@ export function v2StructureKey(controller: any): string {
  */
 export function mapControllerStates(controller: any): MappedNode[] {
     const lastContact = tsValue(controller?.lastContactTime) || tsValue(controller?.status?.lastContact);
+    const online = Boolean(controller?.online ?? controller?.status?.online);
     return [
         {
             id: 'controller.id',
@@ -125,7 +126,19 @@ export function mapControllerStates(controller: any): MappedNode[] {
             id: 'controller.online',
             type: 'state',
             common: { name: 'online', type: 'boolean', role: 'indicator.reachable', read: true, write: false },
-            value: Boolean(controller?.online ?? controller?.status?.online),
+            value: online,
+        },
+        {
+            id: 'controller.unreachable',
+            type: 'state',
+            common: {
+                name: 'unreachable',
+                type: 'boolean',
+                role: 'indicator.maintenance.unreach',
+                read: true,
+                write: false,
+            },
+            value: !online,
         },
         {
             id: 'controller.serial',
