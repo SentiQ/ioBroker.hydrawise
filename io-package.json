@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "hydrawise",
-    "version": "2.0.2",
+    "version": "2.0.3",
     "news": {
+      "2.0.3": {
+        "en": "**NEW**: Controller state `controller.unreachable` with role `indicator.maintenance.unreach`\nupdated dependencies",
+        "de": "**NEU**: Controller-Status `controller.unreachable` mit Rolle `indicator.maintenance.unreach`\nNeue Abhängigkeiten",
+        "ru": "**НОВОЕ**: состояние контроллера «controller.unreachable» с ролью `indicator.maintenance.unreach`\nобновленные зависимости",
+        "pt": "**NOVO**: Estado `controller.unreachable` com a função `indicator.maintenance.unreach`\nnovas dependências",
+        "nl": "**NIEUW**: De status van de controller is `controller.unreachable` met de rol `indicator.maintenance.unreach`\nbijgewerkte afhankelijkheden",
+        "fr": "**NOUVEAU** : État de la manette `controller.unreachable` avec le rôle `indicator.maintenance.unreach`\ndépendances mises à jour",
+        "it": "**NOVITÀ**: Stato del controller `controller.unreachable` con ruolo `indicator.maintenance.unreach`\ndipendenze aggiornate",
+        "es": "**NOVEDAD**: Estado del controlador `controller.unreachable` con rol `indicator.maintenance.unreach`\ndependencias actualizadas",
+        "pl": "**NOWOŚĆ**: Stan kontrolera `controller.unreachable` z rolą `indicator.maintenance.unreach`\nzaktualizowane zależności",
+        "uk": "**НОВИЙ**: стан контролера `controller.unreachable` з роллю `indicator.maintenance.unreach`\nоновлені залежності",
+        "zh-cn": "**新增**：控制器状态 `controller.unreachable`，角色为 `indicator.maintenance.unreach`\n更新的依赖关系"
+      },
       "2.0.2": {
         "en": "**FIXED**: Admin jsonConfig responsive sizes for repository checker\n**FIXED**: Admin jsonConfig uses `i18n: true` with translation files\n**FIXED**: HTTP request timeouts via AbortSignal.timeout instead of global setTimeout",
         "de": "**REPARIERT**: Admin-JSONConfig-Größen für Repository-Checker\n**REPARIERT**: Admin JSONConfig benutzt `i18n: true` bei Übersetzungen\n**REPARIERT**: HTTP-Abfrage-Timeout über AbortSignal.Timeout statt global setTimeout",
@@ -80,19 +93,6 @@
         "pl": "zaktualizowana zależność kontrolera js-\nzaktualizowany @ iobroker / adapter-dev zależność",
         "uk": "оновлена залежність js-controller\n@iobroker/adapter-dev залежностей",
         "zh-cn": "更新 js 控制器依赖性\n更新@iobroduc/adapter-dev 依赖性"
-      },
-      "1.0.4": {
-        "en": "fixed dependencies\nfixed schema URLs",
-        "de": "feste abhängigkeiten\nfestes Schema URLs",
-        "ru": "фиксированные зависимости\nфиксированная схема URL",
-        "pt": "dependências fixas\nesquema fixo URLs",
-        "nl": "vaste afhankelijkheden\nvast schema URL's",
-        "fr": "dépendances fixes\nschéma fixe URLs",
-        "it": "dipendenze fisse\nschema fisso URLs",
-        "es": "dependencias fijas\nesquema fijo URLs",
-        "pl": "stałe zależności\nstałe schematy URL",
-        "uk": "фіксовані залежності\nфіксована схема Контакти",
-        "zh-cn": "固定依赖关系\n固定计划 URL( URL)"
       }
     },
     "titleLang": {

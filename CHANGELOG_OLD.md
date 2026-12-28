@@ -1,4 +1,9 @@
 # Older changes
+## 1.0.6 (2026-08-09)
+
+- (SentiQ) updated dependencies
+- (SentiQ) Adapter requires node.js >= 22 now
+
 ## 1.0.5 (2025-12-05)
 
 - (SentiQ) updated js-controller dependency
